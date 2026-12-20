@@ -1,0 +1,66 @@
+.cfmark{display:inline-flex;gap:10px;align-items:center;color:#fff;white-space:nowrap;text-align:left;font-size:17px;line-height:1.25;font-weight:800;letter-spacing:.035em}
+.cfmark img,.brand-image .cfmark img,.footer-brand .cfmark img{width:54px!important;height:auto!important;flex:none}
+.cfmark small{display:block;font-size:10px;color:#edba50;letter-spacing:.28em}
+body .button.button-primary{background:#edba50;color:#07111f;border-color:#edba50;box-shadow:none;cursor:pointer}
+body .button.button-primary:hover{background:#ffce73;color:#07111f}
+body .hero h1 span{color:#edba50;background:none;-webkit-text-fill-color:currentColor}
+.cf{background:#fff;color:#12243b;padding:clamp(54px,7vw,104px) 0;scroll-margin-top:100px}
+.cf.soft{background:#f3f6fa}
+.cf.dark,.cfpanel{background:#0b192b;color:#f6f9ff}
+.cf .kicker{color:#006965;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:800}
+.cf.dark .kicker{color:#edba50}
+.cf h1,.cf h2,.cf h3,.cf p{margin:0 0 1rem;color:inherit;text-wrap:pretty}
+.cf h1,.cf h2{font-size:clamp(2rem,3.6vw,3.35rem);line-height:1.09;letter-spacing:-.04em;max-width:26ch;margin-bottom:1.6rem}
+.cf h3{font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.24;letter-spacing:-.025em}
+.cf p{max-width:67ch;font-size:1.07rem}
+.cf a:not(.button){color:#006863;font-weight:700;text-underline-offset:4px}
+.cf a:not(.button):hover{text-decoration:underline}
+.cf.dark a:not(.button){color:#69e0d6}
+.cfrows,.cfsplit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(26px,5vw,82px)}
+.cfsplit{align-items:center;row-gap:30px}
+.cfrows article{padding:24px 0;border-top:1px solid #98a7b666}
+.cfrows .cftext{font-size:.93rem}
+.cfphoto{width:100%;aspect-ratio:1.6;object-fit:cover;object-position:50% 36%;border-radius:18px}
+#segmentos h3{margin:20px 0 5px}
+#sobre .cfphoto{aspect-ratio:1.45;object-position:50% 26%}
+.cfpanel{border-radius:20px;padding:clamp(22px,4vw,50px)}
+.cfpanel strong{display:block;font-size:clamp(1.4rem,3vw,2.4rem);color:#edba50;overflow-wrap:anywhere;margin-bottom:15px}
+.cf label,.cf legend{display:block;font-weight:650}
+.cf input:not([type=radio]),.cf select{display:block;padding:12px;width:100%;border:1px solid #8290a1;border-radius:8px;margin:7px 0 18px;background:white;color:#12243b}
+.cf :focus-visible{outline:3px solid #169994;outline-offset:4px}
+.cf .button{white-space:normal;text-align:center;line-height:1.35;min-height:48px}
+.cfquiz{max-width:780px}
+.cf fieldset{border:0;border-top:1px solid #c7d2df;margin:0;padding:16px 0 24px;min-width:0}
+.cf legend{padding:10px 0;float:left;width:100%}
+.cf fieldset label{display:inline-flex;align-items:center;gap:6px;padding:9px 16px 9px 0;cursor:pointer}
+.cf input[type=radio]{width:19px;height:19px;accent-color:#006965}
+.cf [hidden]{display:none!important}
+#relatorio{scroll-margin-top:110px}
+#relatorio li{padding:6px 0}
+#relatorio a,#relatorio button{margin:10px 12px 10px 0}
+#erro{color:#a53c16}
+#avaliacao{background:#f4f7fb}
+@media(max-width:760px){
+.cfrows,.cfsplit{grid-template-columns:minmax(0,1fr)}
+.cf .button{width:100%;padding:14px 10px}
+.cf .container{width:90%;margin:auto}
+.cfmark{font-size:14px;gap:7px}
+.brand-image .cfmark img{width:42px!important}
+.cfmark small{font-size:8px}
+.cf fieldset label{font-size:.9rem;padding-right:10px}
+.cf h1,.cf h2{font-size:clamp(1.75rem,8vw,2.25rem)}
+}
+
+body .hero-microcopy{margin:14px 0 0}
+body .hero-copy h1{font-size:clamp(38px,5.1vw,72px);line-height:1.04}
+body .hero{padding-top:clamp(32px,4vw,64px)}
+body .hero-lead{font-size:clamp(17px,1.38vw,21px)}
+body .hero-actions{gap:12px}
+body .hero-actions .button{padding:14px 20px}
+@media(max-width:760px){body .hero-copy h1{font-size:clamp(35px,10vw,48px)}body .hero-visual{margin-top:0}}
+#relatorio button{padding:12px;background:white;color:#006965;border:1px solid;border-radius:10px;cursor:pointer}
+body .cf .cfpanel a.button{color:#07111f}
+body .cf .cfpanel p{font-size:.97rem}
+body .cfmark small{margin-top:1px}
+#avaliacao fieldset{padding-right:30px}
+@media(max-width:450px){#avaliacao fieldset{padding-right:0}body:has(#avaliacao) .floating-actions{display:none}}
