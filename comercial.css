@@ -65,15 +65,45 @@ body .cfmark small{margin-top:1px}
 #avaliacao fieldset{padding-right:30px}
 @media(max-width:450px){#avaliacao fieldset{padding-right:0}body:has(#avaliacao) .floating-actions{display:none}}
 
-/* Fotografias da rotina profissional: enquadramentos por imagem, sem distorção. */
-.cfphoto{height:auto}
-.hero-photo-card{aspect-ratio:1 / 1;max-height:660px}
-.hero-photo-card img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
-.cfphoto.cfphoto-lideranca-campo{object-position:50% 26%}
-.cfphoto.cfphoto-visita-obra{object-position:50% 0%}
-.cfphoto.cfphoto-corredor-logistico{object-position:50% 49%}
-.cfphoto.cfphoto-infraestrutura-campo{aspect-ratio:1.15;object-position:50% 42%}
-.cfphoto.cfphoto-analise-tecnologia{object-position:50% 45%}
-#sobre .cfphoto.cfphoto-fundador-escritorio{aspect-ratio:1.15;object-position:50% 30%}
-.method-photo img{object-position:50% 36%}
-@media(max-width:680px){.hero-photo-card{aspect-ratio:1 / 1;max-height:none}}
+/* Fotografias profissionais — preservar o assunto e respeitar a proporção original. */
+.cfphoto{display:block;width:100%;height:auto;object-fit:cover;border-radius:20px}
+
+/* A legenda ocupa uma área própria, sem escurecer o tablet ou o rosto. */
+body .hero-visual{width:100%;max-width:580px;justify-self:end}
+body .hero-photo-card{display:flex;flex-direction:column;aspect-ratio:auto;height:auto;min-height:0;max-height:none;border-radius:28px;overflow:hidden}
+body .hero-photo-card img{display:block;flex:none;width:100%;height:auto;min-height:0;aspect-ratio:1 / 1;object-fit:cover;object-position:50% 32%;border-radius:0}
+body .hero-photo-shade{display:none}
+body .hero-photo-card figcaption{position:static;inset:auto;display:grid;gap:5px;padding:15px 22px 19px;background:#0b192b}
+body .hero-photo-card figcaption strong{max-width:none;font-size:clamp(17px,1.5vw,22px);line-height:1.22}
+
+/* Os dois cards da home têm o mesmo tamanho e mais área vertical. */
+#segmentos .cfphoto{aspect-ratio:5 / 4;max-width:none;margin:0}
+#segmentos .cfphoto-lideranca-campo{object-position:50% 34%}
+#segmentos .cfphoto-visita-obra{object-position:50% 0%}
+
+/* Nas páginas comerciais, fotos verticais não são forçadas a faixas horizontais. */
+.cfphoto.cfphoto-lideranca-campo{aspect-ratio:1 / 1;max-width:500px;margin-inline:auto;object-position:50% 37%}
+.cfphoto.cfphoto-visita-obra{aspect-ratio:1 / 1;max-width:500px;margin-inline:auto;object-position:50% 0%}
+.cfphoto.cfphoto-corredor-logistico{aspect-ratio:3 / 4;max-width:420px;margin-inline:auto;object-position:center}
+.cfphoto.cfphoto-infraestrutura-campo{aspect-ratio:1 / 1;max-width:500px;margin-inline:auto;object-position:50% 42%}
+.cfphoto.cfphoto-analise-tecnologia{aspect-ratio:5 / 4;max-width:540px;margin-inline:auto;object-position:center}
+#sobre .cfphoto.cfphoto-fundador-escritorio{aspect-ratio:1 / 1;max-width:500px;margin-inline:auto;object-position:50% 32%}
+
+/* O registro da reunião também permanece livre de sobreposição de texto. */
+body .method-photo{aspect-ratio:auto;height:auto;min-height:0;overflow:hidden}
+body .method-photo img{display:block;width:100%;height:auto;min-height:0;aspect-ratio:5 / 4;object-fit:cover;object-position:center}
+body .method-photo::after{display:none}
+body .method-photo-caption{position:static;inset:auto;padding:15px 20px 20px;background:#0b192b}
+body .method-photo-caption strong{font-size:clamp(17px,1.6vw,22px);line-height:1.25;margin-top:5px}
+
+@media(max-width:1180px){
+  body .hero-visual{justify-self:center;max-width:580px}
+}
+@media(max-width:760px){
+  body .hero-visual{width:100%;max-width:100%}
+  body .hero-photo-card{border-radius:20px}
+  body .hero-photo-card figcaption{padding:14px 16px 17px}
+  #segmentos .cfphoto{aspect-ratio:5 / 4}
+  .cfphoto.cfphoto-corredor-logistico{max-width:360px}
+  body .method-photo{width:100%;max-width:540px;margin-inline:auto}
+}
