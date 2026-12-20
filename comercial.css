@@ -64,3 +64,16 @@ body .cf .cfpanel p{font-size:.97rem}
 body .cfmark small{margin-top:1px}
 #avaliacao fieldset{padding-right:30px}
 @media(max-width:450px){#avaliacao fieldset{padding-right:0}body:has(#avaliacao) .floating-actions{display:none}}
+
+/* Fotografias da rotina profissional: enquadramentos por imagem, sem distorção. */
+.cfphoto{height:auto}
+.hero-photo-card{aspect-ratio:1 / 1;max-height:660px}
+.hero-photo-card img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
+.cfphoto.cfphoto-lideranca-campo{object-position:50% 26%}
+.cfphoto.cfphoto-visita-obra{object-position:50% 0%}
+.cfphoto.cfphoto-corredor-logistico{object-position:50% 49%}
+.cfphoto.cfphoto-infraestrutura-campo{object-position:50% 32%}
+.cfphoto.cfphoto-analise-tecnologia{object-position:50% 45%}
+#sobre .cfphoto.cfphoto-fundador-escritorio{aspect-ratio:1.15;object-position:50% 30%}
+.method-photo img{object-position:50% 36%}
+@media(max-width:680px){.hero-photo-card{aspect-ratio:1 / 1;max-height:none}}
