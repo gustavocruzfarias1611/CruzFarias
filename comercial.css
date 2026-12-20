@@ -72,7 +72,7 @@ body .cfmark small{margin-top:1px}
 .cfphoto.cfphoto-lideranca-campo{object-position:50% 26%}
 .cfphoto.cfphoto-visita-obra{object-position:50% 0%}
 .cfphoto.cfphoto-corredor-logistico{object-position:50% 49%}
-.cfphoto.cfphoto-infraestrutura-campo{object-position:50% 32%}
+.cfphoto.cfphoto-infraestrutura-campo{aspect-ratio:1.15;object-position:50% 42%}
 .cfphoto.cfphoto-analise-tecnologia{object-position:50% 45%}
 #sobre .cfphoto.cfphoto-fundador-escritorio{aspect-ratio:1.15;object-position:50% 30%}
 .method-photo img{object-position:50% 36%}
